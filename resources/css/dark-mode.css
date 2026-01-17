@@ -1,0 +1,418 @@
+/**
+ * Dark Mode Support for Legacy Components
+ * This file provides dark mode styles for AngularJS and legacy PHP components
+ */
+
+:root {
+  /* Light mode (default) */
+  --cdash-bg-primary: #ffffff;
+  --cdash-bg-secondary: #f9fafb;
+  --cdash-bg-tertiary: #f3f4f6;
+  --cdash-text-primary: #1f2937;
+  --cdash-text-secondary: #6b7280;
+  --cdash-text-tertiary: #9ca3af;
+  --cdash-border: #e5e7eb;
+  --cdash-border-light: #f3f4f6;
+  --cdash-shadow: rgba(0, 0, 0, 0.05);
+  --cdash-shadow-lg: rgba(0, 0, 0, 0.1);
+  --cdash-hover-bg: #f9fafb;
+  --cdash-table-stripe: #f9fafb;
+  --cdash-input-bg: #ffffff;
+  --cdash-input-border: #d1d5db;
+  --cdash-input-focus: #3b82f6;
+}
+
+.dark {
+  /* Dark mode overrides */
+  --cdash-bg-primary: #0f172a;
+  --cdash-bg-secondary: #1e293b;
+  --cdash-bg-tertiary: #334155;
+  --cdash-text-primary: #f1f5f9;
+  --cdash-text-secondary: #cbd5e1;
+  --cdash-text-tertiary: #94a3b8;
+  --cdash-border: #475569;
+  --cdash-border-light: #334155;
+  --cdash-shadow: rgba(0, 0, 0, 0.3);
+  --cdash-shadow-lg: rgba(0, 0, 0, 0.5);
+  --cdash-hover-bg: #1e293b;
+  --cdash-table-stripe: #1a202c;
+  --cdash-input-bg: #1e293b;
+  --cdash-input-border: #475569;
+  --cdash-input-focus: #60a5fa;
+}
+
+/* Header styling */
+#header {
+  background-color: var(--cdash-bg-secondary);
+  color: var(--cdash-text-primary);
+  border-bottom: 1px solid var(--cdash-border);
+}
+
+#headertop {
+  background-color: var(--cdash-bg-secondary);
+}
+
+#headerbottom {
+  background-color: var(--cdash-bg-primary);
+}
+
+#topmenu {
+  background-color: var(--cdash-bg-secondary);
+  color: var(--cdash-text-primary);
+}
+
+#topmenu .cdash-link,
+.cdash-link {
+  color: var(--cdash-input-focus);
+}
+
+#topmenu .cdash-link:hover,
+.cdash-link:hover {
+  color: var(--cdash-text-primary);
+  text-decoration: underline;
+}
+
+#headername2 {
+  color: var(--cdash-text-primary);
+}
+
+/* Navigation styling */
+#navigation {
+  background-color: var(--cdash-bg-primary);
+  color: var(--cdash-text-primary);
+}
+
+#navigation li a {
+  background-color: transparent;
+  color: var(--cdash-text-primary);
+}
+
+#navigation li a:hover {
+  background-color: var(--cdash-hover-bg);
+  color: var(--cdash-input-focus);
+}
+
+#navigation ul {
+  background-color: var(--cdash-bg-secondary);
+  border: 1px solid var(--cdash-border);
+  box-shadow: 0 2px 8px var(--cdash-shadow-lg);
+}
+
+#navigation ul li a {
+  border-bottom: 1px solid var(--cdash-border-light);
+}
+
+/* Tables */
+table {
+  background-color: var(--cdash-bg-primary);
+  color: var(--cdash-text-primary);
+  border-color: var(--cdash-border);
+}
+
+table thead {
+  background-color: var(--cdash-bg-secondary);
+  border-color: var(--cdash-border);
+}
+
+table tbody tr {
+  border-color: var(--cdash-border-light);
+}
+
+table tbody tr:hover {
+  background-color: var(--cdash-hover-bg);
+}
+
+table tbody tr:nth-child(odd) {
+  background-color: var(--cdash-table-stripe);
+}
+
+table td,
+table th {
+  border-color: var(--cdash-border-light);
+}
+
+/* Forms */
+input[type="text"],
+input[type="password"],
+input[type="email"],
+input[type="date"],
+input[type="time"],
+input[type="number"],
+select,
+textarea {
+  background-color: var(--cdash-input-bg);
+  color: var(--cdash-text-primary);
+  border: 1px solid var(--cdash-input-border);
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus,
+input[type="email"]:focus,
+input[type="date"]:focus,
+input[type="time"]:focus,
+input[type="number"]:focus,
+select:focus,
+textarea:focus {
+  border-color: var(--cdash-input-focus);
+  background-color: var(--cdash-input-bg);
+  color: var(--cdash-text-primary);
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+input[type="checkbox"],
+input[type="radio"] {
+  accent-color: var(--cdash-input-focus);
+}
+
+/* Buttons */
+button,
+input[type="button"],
+input[type="submit"],
+.btn {
+  background-color: var(--cdash-hover-bg);
+  color: var(--cdash-text-primary);
+  border: 1px solid var(--cdash-border);
+}
+
+button:hover,
+input[type="button"]:hover,
+input[type="submit"]:hover,
+.btn:hover {
+  background-color: var(--cdash-bg-tertiary);
+  border-color: var(--cdash-input-focus);
+}
+
+button:active,
+input[type="button"]:active,
+input[type="submit"]:active,
+.btn:active {
+  background-color: var(--cdash-bg-secondary);
+}
+
+/* Panels and boxes */
+.panel,
+.box,
+.card,
+.alert {
+  background-color: var(--cdash-bg-primary);
+  border: 1px solid var(--cdash-border);
+  color: var(--cdash-text-primary);
+}
+
+.panel-header,
+.box-header {
+  background-color: var(--cdash-bg-secondary);
+  border-bottom: 1px solid var(--cdash-border);
+  color: var(--cdash-text-primary);
+}
+
+/* Status badges and test results */
+.normal {
+  background-color: #4ade80 !important;
+}
+
+.warning {
+  background-color: #facc15 !important;
+}
+
+.error {
+  background-color: #ef4444 !important;
+}
+
+.disabled-test {
+  background-color: #fbbf24 !important;
+}
+
+.normal-text {
+  color: #4ade80;
+}
+
+.warning-text {
+  color: #facc15;
+}
+
+.error-text {
+  color: #ef4444;
+}
+
+/* Tabs */
+.nav-tabs {
+  border-bottom: 1px solid var(--cdash-border);
+  background-color: var(--cdash-bg-secondary);
+}
+
+.nav-tabs > li > a {
+  color: var(--cdash-text-secondary);
+  background-color: transparent;
+  border: none;
+}
+
+.nav-tabs > li > a:hover {
+  background-color: var(--cdash-hover-bg);
+  border-bottom: 2px solid var(--cdash-input-focus);
+}
+
+.nav-tabs > li.active > a,
+.nav-tabs > li.active > a:hover,
+.nav-tabs > li.active > a:focus {
+  background-color: var(--cdash-bg-primary);
+  border-bottom: 2px solid var(--cdash-input-focus);
+  color: var(--cdash-text-primary);
+}
+
+/* Tab content */
+.tab-content {
+  background-color: var(--cdash-bg-primary);
+  border: 1px solid var(--cdash-border);
+  border-top: none;
+}
+
+/* Code blocks */
+code,
+pre {
+  background-color: var(--cdash-bg-secondary);
+  color: var(--cdash-text-primary);
+  border: 1px solid var(--cdash-border);
+  padding: 10px;
+  border-radius: 4px;
+}
+
+/* Tooltips */
+.tooltip {
+  background-color: var(--cdash-bg-secondary);
+  color: var(--cdash-text-primary);
+  border: 1px solid var(--cdash-border);
+}
+
+.tooltip-inner {
+  background-color: var(--cdash-bg-secondary) !important;
+  color: var(--cdash-text-primary) !important;
+}
+
+.tooltip.top .tooltip-arrow,
+.tooltip.bottom .tooltip-arrow,
+.tooltip.left .tooltip-arrow,
+.tooltip.right .tooltip-arrow {
+  border-color: var(--cdash-bg-secondary);
+}
+
+/* Scrollbars in dark mode */
+.dark ::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.dark ::-webkit-scrollbar-track {
+  background: var(--cdash-bg-secondary);
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: var(--cdash-bg-tertiary);
+  border-radius: 4px;
+}
+
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: var(--cdash-border);
+}
+
+/* Modal styling */
+.modal-header {
+  background-color: var(--cdash-bg-secondary);
+  border-color: var(--cdash-border);
+  color: var(--cdash-text-primary);
+}
+
+.modal-body {
+  background-color: var(--cdash-bg-primary);
+  color: var(--cdash-text-primary);
+}
+
+.modal-footer {
+  background-color: var(--cdash-bg-secondary);
+  border-color: var(--cdash-border);
+}
+
+/* Dropdown menus */
+.dropdown-menu {
+  background-color: var(--cdash-bg-primary);
+  border: 1px solid var(--cdash-border);
+  box-shadow: 0 2px 8px var(--cdash-shadow-lg);
+}
+
+.dropdown-menu > li > a {
+  color: var(--cdash-text-primary);
+}
+
+.dropdown-menu > li > a:hover,
+.dropdown-menu > li > a:focus {
+  background-color: var(--cdash-hover-bg);
+  color: var(--cdash-input-focus);
+}
+
+/* Alerts */
+.alert-success {
+  background-color: rgba(16, 185, 129, 0.1);
+  border-color: #10b981;
+  color: #d1fae5;
+}
+
+.alert-warning {
+  background-color: rgba(245, 158, 11, 0.1);
+  border-color: #f59e0b;
+  color: #fef3c7;
+}
+
+.alert-danger {
+  background-color: rgba(239, 68, 68, 0.1);
+  border-color: #ef4444;
+  color: #fee2e2;
+}
+
+.alert-info {
+  background-color: rgba(59, 130, 246, 0.1);
+  border-color: #3b82f6;
+  color: #bfdbfe;
+}
+
+/* Progress bars */
+.progress {
+  background-color: var(--cdash-bg-secondary);
+  border: 1px solid var(--cdash-border);
+}
+
+.progress-bar {
+  background-color: var(--cdash-input-focus);
+}
+
+/* Well/jumbotron styling */
+.well {
+  background-color: var(--cdash-bg-secondary);
+  border: 1px solid var(--cdash-border);
+  color: var(--cdash-text-primary);
+}
+
+/* Dark mode toggle button styling */
+.cdash-dark-mode-toggle {
+  display: inline-flex;
+  align-items: center;
+  vertical-align: middle;
+}
+
+/* Ensure text is readable on all backgrounds */
+body {
+  background-color: var(--cdash-bg-primary);
+  color: var(--cdash-text-primary);
+}
+
+/* Disable forced colors for better dark mode support */
+@media (prefers-color-scheme: dark) {
+  body {
+    color-scheme: dark;
+  }
+}
+
+@media (prefers-color-scheme: light) {
+  body {
+    color-scheme: light;
+  }
+}

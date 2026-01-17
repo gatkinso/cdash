@@ -25,6 +25,7 @@ mix.copy('resources/js/angular/views/partials/*.html', 'public/assets/js/angular
 // Copy CSS files
 mix.css('resources/css/cdash.css', 'public/assets/css/cdash.css');
 mix.css('resources/css/colorblind.css', 'public/assets/css/colorblind.css');
+mix.css('resources/css/dark-mode.css', 'public/assets/css/dark-mode.css');
 
 mix.css('resources/css/legacy.css', 'public/assets/css/legacy.css');
 mix.css('resources/css/legacy_vue.css', 'public/assets/css/legacy_vue.css');

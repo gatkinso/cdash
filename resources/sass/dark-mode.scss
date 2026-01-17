@@ -1,0 +1,239 @@
+/**
+ * Dark Mode Utilities
+ * Provides CSS custom properties and utility classes for dark mode support
+ */
+
+:root {
+  /* Light mode (default) */
+  --cdash-bg-primary: #ffffff;
+  --cdash-bg-secondary: #f9fafb;
+  --cdash-bg-tertiary: #f3f4f6;
+  --cdash-text-primary: #1f2937;
+  --cdash-text-secondary: #6b7280;
+  --cdash-text-tertiary: #9ca3af;
+  --cdash-border: #e5e7eb;
+  --cdash-border-light: #f3f4f6;
+  --cdash-shadow: rgba(0, 0, 0, 0.05);
+  --cdash-shadow-lg: rgba(0, 0, 0, 0.1);
+  --cdash-hover-bg: #f9fafb;
+  --cdash-table-stripe: #f9fafb;
+  --cdash-input-bg: #ffffff;
+  --cdash-input-border: #d1d5db;
+  --cdash-input-focus: #3b82f6;
+  --cdash-success-bg: #dcfce7;
+  --cdash-success-border: #86efac;
+  --cdash-success-text: #166534;
+  --cdash-warning-bg: #fef3c7;
+  --cdash-warning-border: #fde047;
+  --cdash-warning-text: #92400e;
+  --cdash-error-bg: #fee2e2;
+  --cdash-error-border: #fca5a5;
+  --cdash-error-text: #991b1b;
+  --cdash-info-bg: #dbeafe;
+  --cdash-info-border: #93c5fd;
+  --cdash-info-text: #1e40af;
+}
+
+.dark {
+  /* Dark mode overrides */
+  --cdash-bg-primary: #0f172a;
+  --cdash-bg-secondary: #1e293b;
+  --cdash-bg-tertiary: #334155;
+  --cdash-text-primary: #f1f5f9;
+  --cdash-text-secondary: #cbd5e1;
+  --cdash-text-tertiary: #94a3b8;
+  --cdash-border: #475569;
+  --cdash-border-light: #334155;
+  --cdash-shadow: rgba(0, 0, 0, 0.3);
+  --cdash-shadow-lg: rgba(0, 0, 0, 0.5);
+  --cdash-hover-bg: #1e293b;
+  --cdash-table-stripe: #1a202c;
+  --cdash-input-bg: #1e293b;
+  --cdash-input-border: #475569;
+  --cdash-input-focus: #60a5fa;
+  --cdash-success-bg: #064e3b;
+  --cdash-success-border: #10b981;
+  --cdash-success-text: #d1fae5;
+  --cdash-warning-bg: #78350f;
+  --cdash-warning-border: #f59e0b;
+  --cdash-warning-text: #fef3c7;
+  --cdash-error-bg: #7f1d1d;
+  --cdash-error-border: #ef4444;
+  --cdash-error-text: #fee2e2;
+  --cdash-info-bg: #0c2d4d;
+  --cdash-info-border: #3b82f6;
+  --cdash-info-text: #bfdbfe;
+}
+
+/* Utility classes using CSS custom properties */
+.cdash-bg-primary {
+  background-color: var(--cdash-bg-primary);
+}
+
+.cdash-bg-secondary {
+  background-color: var(--cdash-bg-secondary);
+}
+
+.cdash-bg-tertiary {
+  background-color: var(--cdash-bg-tertiary);
+}
+
+.cdash-text-primary {
+  color: var(--cdash-text-primary);
+}
+
+.cdash-text-secondary {
+  color: var(--cdash-text-secondary);
+}
+
+.cdash-text-tertiary {
+  color: var(--cdash-text-tertiary);
+}
+
+.cdash-border {
+  border-color: var(--cdash-border);
+}
+
+.cdash-border-light {
+  border-color: var(--cdash-border-light);
+}
+
+/* Interactive elements */
+.cdash-input,
+input,
+select,
+textarea {
+  background-color: var(--cdash-input-bg);
+  border-color: var(--cdash-input-border);
+  color: var(--cdash-text-primary);
+  
+  &:focus {
+    border-color: var(--cdash-input-focus);
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+  }
+}
+
+.dark input,
+.dark select,
+.dark textarea {
+  background-color: var(--cdash-input-bg);
+  border-color: var(--cdash-input-border);
+  color: var(--cdash-text-primary);
+}
+
+/* Status badges */
+.cdash-alert-success {
+  background-color: var(--cdash-success-bg);
+  border-color: var(--cdash-success-border);
+  color: var(--cdash-success-text);
+}
+
+.cdash-alert-warning {
+  background-color: var(--cdash-warning-bg);
+  border-color: var(--cdash-warning-border);
+  color: var(--cdash-warning-text);
+}
+
+.cdash-alert-error {
+  background-color: var(--cdash-error-bg);
+  border-color: var(--cdash-error-border);
+  color: var(--cdash-error-text);
+}
+
+.cdash-alert-info {
+  background-color: var(--cdash-info-bg);
+  border-color: var(--cdash-info-border);
+  color: var(--cdash-info-text);
+}
+
+/* Tables */
+table {
+  background-color: var(--cdash-bg-primary);
+  color: var(--cdash-text-primary);
+  border-color: var(--cdash-border);
+
+  thead {
+    background-color: var(--cdash-bg-secondary);
+    border-color: var(--cdash-border);
+  }
+
+  tbody tr {
+    border-color: var(--cdash-border-light);
+
+    &:nth-child(odd) {
+      background-color: var(--cdash-table-stripe);
+    }
+
+    &:hover {
+      background-color: var(--cdash-hover-bg);
+    }
+  }
+
+  td, th {
+    border-color: var(--cdash-border-light);
+  }
+}
+
+/* Cards and panels */
+.cdash-card,
+.panel,
+.alert,
+.box {
+  background-color: var(--cdash-bg-primary);
+  border-color: var(--cdash-border);
+  color: var(--cdash-text-primary);
+}
+
+.cdash-card-secondary {
+  background-color: var(--cdash-bg-secondary);
+}
+
+/* Buttons */
+button,
+.btn,
+.button,
+a.btn,
+a.button {
+  color: var(--cdash-text-primary);
+
+  &:hover {
+    background-color: var(--cdash-hover-bg);
+  }
+}
+
+/* Code blocks */
+code,
+pre {
+  background-color: var(--cdash-bg-secondary);
+  border-color: var(--cdash-border);
+  color: var(--cdash-text-primary);
+}
+
+/* Links */
+a {
+  color: var(--cdash-input-focus);
+
+  &:hover {
+    color: var(--cdash-input-focus);
+    opacity: 0.8;
+  }
+}
+
+/* Scrollbar styling for dark mode */
+.dark ::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.dark ::-webkit-scrollbar-track {
+  background: var(--cdash-bg-secondary);
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: var(--cdash-bg-tertiary);
+  border-radius: 4px;
+
+  &:hover {
+    background: var(--cdash-border);
+  }
+}

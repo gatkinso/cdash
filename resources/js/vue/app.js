@@ -6,6 +6,7 @@ import { createApolloProvider } from '@vue/apollo-option';
 import VueApolloComponents from '@vue/apollo-components';
 import { relayStylePagination } from '@apollo/client/utilities';
 import { DefaultApolloClient } from '@vue/apollo-composable';
+import { initializeDarkMode } from '../composables/useDarkMode';
 
 const BuildConfigure = Vue.defineAsyncComponent(() => import('./components/BuildConfigure'));
 const BuildNotesPage = Vue.defineAsyncComponent(() => import('./components/BuildNotesPage.vue'));
@@ -32,6 +33,7 @@ const BuildTargetsPage = Vue.defineAsyncComponent(() => import('./components/Bui
 const BuildCommandsPage = Vue.defineAsyncComponent(() => import('./components/BuildCommandsPage.vue'));
 const CoverageFilePage = Vue.defineAsyncComponent(() => import('./components/CoverageFilePage.vue'));
 const BuildCoveragePage = Vue.defineAsyncComponent(() => import('./components/BuildCoveragePage.vue'));
+const DarkModeToggle = Vue.defineAsyncComponent(() => import('./components/DarkModeToggle.vue'));
 
 const cdash_components = {
   BuildConfigure,
@@ -59,19 +61,15 @@ const cdash_components = {
   BuildCommandsPage,
   CoverageFilePage,
   BuildCoveragePage,
+  DarkModeToggle,
 };
 
 const app = Vue.createApp({
   components:  cdash_components,
 });
 
-app.config.globalProperties.$baseURL = $('#app').attr('data-app-url');
-
-axios.defaults.baseURL = app.config.globalProperties.$baseURL;
-axios.defaults.headers.common['X-Requested-With'] = 'XMLHttpRequest';
-const token = document.head.querySelector('meta[name="csrf-token"]');
-if (token) {
-  axios.defaults.headers.common['X-CSRF-TOKEN'] = token.content;
+// Initialize dark mode
+initializeDarkMode();
 }
 else {
   console.error('CSRF token not found: https://laravel.com/docs/csrf#csrf-x-csrf-token');

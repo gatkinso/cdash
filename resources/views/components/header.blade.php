@@ -38,6 +38,7 @@ $userInProject = isset($project) && auth()->user() !== null && \App\Models\Proje
                       <a class="cdash-link" href="{{ route('register') }}">{{ __('Register') }}</a>
                     @endif
                 @endif
+                <dark-mode-toggle class="cdash-dark-mode-toggle"></dark-mode-toggle>
             </span>
         </div>
     </div>
