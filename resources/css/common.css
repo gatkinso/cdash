@@ -1336,3 +1336,41 @@ html.dark-mode .legendLayer .background {
   fill: rgba(40, 40, 40, 0.85);
   stroke: rgba(200, 200, 200, 0.85);
 }
+
+html.dark-mode input,
+html.dark-mode input[type="text"],
+html.dark-mode input[type="email"],
+html.dark-mode input[type="password"],
+html.dark-mode input[type="search"],
+html.dark-mode input[type="number"],
+html.dark-mode input[type="url"],
+html.dark-mode textarea,
+html.dark-mode select {
+  background-color: #2d2d2d;
+  color: #e0e0e0;
+  border: 1px solid #555;
+}
+
+html.dark-mode input:focus,
+html.dark-mode input[type="text"]:focus,
+html.dark-mode input[type="email"]:focus,
+html.dark-mode input[type="password"]:focus,
+html.dark-mode input[type="search"]:focus,
+html.dark-mode input[type="number"]:focus,
+html.dark-mode input[type="url"]:focus,
+html.dark-mode textarea:focus,
+html.dark-mode select:focus {
+  border-color: #7796DF;
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(119, 150, 223, 0.3);
+}
+
+html.dark-mode select option {
+  background-color: #2d2d2d;
+  color: #e0e0e0;
+}
+
+html.dark-mode ::selection {
+  background-color: #5775b9;
+  color: #ffffff;
+}
