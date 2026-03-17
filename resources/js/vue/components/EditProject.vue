@@ -520,27 +520,9 @@
                   <tr>
                     <td />
                     <td>
-                      <label for="logo">Select Logo</label>
-                      <input
-                        name="logo"
-                        type="file"
-                        accept="image/*"
-                        @change="uploadLogo"
-                      >
-                      <i v-show="logoTooLarge">
-                        File too large ({{ logoHeight }}px).  Max height allowed is 100px
-                      </i>
-                      <img
-                        :src="previewLogo"
-                        class="thumb"
-                      >
-                      <button
-                        v-show="previewLogo"
-                        @click="previewLogo = null"
-                      >
-                        Remove
-                      </button>
-
+                      <div align="right">
+                        <strong>Select Logo:</strong>
+                      </div>
                       <span
                         id="logo_help"
                         class="help_content"
@@ -562,13 +544,35 @@
                         >
                       </a>
                     </td>
+                    <td>
+                      <input
+                        name="logo"
+                        type="file"
+                        accept="image/*"
+                        @change="uploadLogo"
+                      >
+                      <i v-show="logoTooLarge">
+                        File too large ({{ logoHeight }}px).  Max height allowed is 100px
+                      </i>
+                      <div v-show="previewLogo" class="logo-preview">
+                        <img
+                          :src="previewLogo"
+                          class="thumb"
+                        >
+                        <button @click="previewLogo = null">
+                          Remove
+                        </button>
+                      </div>
+                    </td>
                   </tr>
                   <tr v-if="cdash.edit == 1">
                     <td />
                     <td>
-                      <div valign="top">
+                      <div align="right">
                         <strong>Current logo:</strong>
                       </div>
+                    </td>
+                    <td>
                       <span v-if="cdash.project.ImageId == null">
                         [none]
                       </span>
@@ -2465,3 +2469,25 @@ export default {
   },
 };
 </script>
+
+<style scoped>
+.tab-pane table td {
+  padding-top: 6px;
+  padding-bottom: 6px;
+}
+
+.tab-pane table td:nth-child(2) {
+  padding-right: 12px;
+}
+
+.tab-pane table td:nth-child(3) {
+  padding-left: 4px;
+}
+
+.logo-preview {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 6px;
+}
+</style>

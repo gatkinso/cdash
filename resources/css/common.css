@@ -1322,9 +1322,91 @@ html.dark-mode table {
   color: #e0e0e0;
 }
 
-html.dark-mode .tabb tbody tr td,
-html.dark-mode table tbody tr td {
+html.dark-mode .tabb td,
+html.dark-mode .tabb th {
   border-color: #444;
+}
+
+/* Link colors inside tables */
+html.dark-mode .tabb a,
+html.dark-mode .tabb a:link,
+html.dark-mode .tabb a:visited {
+  color: #90b8f8;
+}
+
+html.dark-mode .tabb a:hover {
+  color: #b8d0fb;
+}
+
+/* .cdash-link used directly on <a> elements */
+html.dark-mode a.cdash-link,
+html.dark-mode a.cdash-link:link,
+html.dark-mode a.cdash-link:visited {
+  color: #90b8f8;
+}
+
+html.dark-mode a.cdash-link:hover {
+  color: #b8d0fb;
+}
+
+/* .cdash-link used as a container */
+html.dark-mode .cdash-link a:link,
+html.dark-mode .cdash-link a:visited {
+  color: #90b8f8;
+}
+
+html.dark-mode .cdash-link a:hover {
+  color: #b8d0fb;
+}
+
+/* Table section title rows */
+html.dark-mode .table-heading1 {
+  background-color: #2c3f6e;
+}
+
+/* Column header rows */
+html.dark-mode .table-heading th:nth-child(odd) {
+  background: #2a3a50;
+}
+
+html.dark-mode .table-heading th:nth-child(even) {
+  background: #253347;
+}
+
+/* Striped body rows */
+html.dark-mode .odd,
+html.dark-mode .tabb tbody tr.odd,
+html.dark-mode .striped.tabb tbody tr:nth-child(odd),
+html.dark-mode .trodd,
+html.dark-mode tr.odd {
+  background-color: #242424 !important;
+}
+
+html.dark-mode .odd td:nth-child(even),
+html.dark-mode .tabb tbody tr.odd td:nth-child(even),
+html.dark-mode .striped.tabb tbody tr:nth-child(odd) td:nth-child(even) {
+  background-color: #282828 !important;
+}
+
+html.dark-mode .even,
+html.dark-mode .tabb tbody tr.even,
+html.dark-mode .striped.tabb tbody tr:nth-child(even),
+html.dark-mode .treven,
+html.dark-mode tr.even {
+  background-color: #242424 !important;
+}
+
+html.dark-mode .even td:nth-child(even),
+html.dark-mode .tabb tbody tr.even td:nth-child(even),
+html.dark-mode .striped.tabb tbody tr:nth-child(even) td:nth-child(even) {
+  background-color: #282828 !important;
+}
+
+/* Override inline bgcolor attributes (e.g. bgcolor="#DDDDDD") */
+html.dark-mode .tabb td[bgcolor],
+html.dark-mode table td[bgcolor] {
+  background-color: #2d2d2d !important;
+  color: #e0e0e0 !important;
 }
 
 html.dark-mode .argument {
@@ -1373,4 +1455,33 @@ html.dark-mode select option {
 html.dark-mode ::selection {
   background-color: #5775b9;
   color: #ffffff;
+}
+
+/* Bootstrap nav-tabs */
+html.dark-mode .nav-tabs {
+  border-bottom-color: #444;
+}
+
+html.dark-mode .nav-tabs .nav-link {
+  color: #aaa;
+  background-color: #2a2a2a;
+  border-color: #444;
+}
+
+html.dark-mode .nav-tabs .nav-link:hover {
+  color: #e0e0e0;
+  background-color: #333;
+  border-color: #555;
+}
+
+html.dark-mode .nav-tabs .nav-link.active {
+  color: #e0e0e0;
+  background-color: #1a1a1a;
+  border-color: #555 #555 #1a1a1a;
+}
+
+html.dark-mode .nav-tabs .nav-link.disabled {
+  color: #555;
+  background-color: #222;
+  border-color: #333;
 }
