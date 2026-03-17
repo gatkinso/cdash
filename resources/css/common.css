@@ -1274,3 +1274,65 @@ background-color: #adcae6
   stroke: rgba(0, 0, 0, 0.85);
   stroke-width: 1;
   }
+
+/* =======================================
+** Dark Mode
+** =====================================*/
+html.dark-mode body {
+  background-color: #1a1a1a;
+  color: #e0e0e0;
+}
+
+html.dark-mode #headerbottom {
+  background: #2a2a2a;
+}
+
+html.dark-mode #headername2,
+html.dark-mode span#subheadername {
+  color: #e0e0e0;
+}
+
+html.dark-mode #headermenu #navigation li a,
+html.dark-mode #headermenu #navigation li a:link,
+html.dark-mode #headermenu #navigation li a:active,
+html.dark-mode #headermenu #navigation li a:visited {
+  color: #e0e0e0;
+}
+
+html.dark-mode #headermenu #navigation li:hover a {
+  color: #ffffff;
+}
+
+html.dark-mode #headermenu #navigation li ul li {
+  background: #3a3a3a;
+  border-bottom: 1px solid #555;
+}
+
+html.dark-mode #headermenu #navigation li ul li:hover {
+  background: #4a4a4a;
+}
+
+html.dark-mode div#banner {
+  background-color: #2c3e50;
+  color: #e0e0e0;
+}
+
+html.dark-mode .tabb,
+html.dark-mode table {
+  color: #e0e0e0;
+}
+
+html.dark-mode .tabb tbody tr td,
+html.dark-mode table tbody tr td {
+  border-color: #444;
+}
+
+html.dark-mode .argument {
+  background-color: #2d2d2d;
+  color: #e0e0e0;
+}
+
+html.dark-mode .legendLayer .background {
+  fill: rgba(40, 40, 40, 0.85);
+  stroke: rgba(200, 200, 200, 0.85);
+}
