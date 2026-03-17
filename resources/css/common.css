@@ -1457,6 +1457,28 @@ html.dark-mode ::selection {
   color: #ffffff;
 }
 
+/* .table-heading rows (column headers and project data rows) */
+html.dark-mode .table-heading {
+  background-color: #2a2a2a !important;
+  color: #e0e0e0;
+}
+
+html.dark-mode .table-heading td {
+  background-color: #2a2a2a !important;
+  color: #e0e0e0;
+}
+
+/* Bootstrap table-striped odd rows */
+html.dark-mode .table-striped > tbody > tr:nth-of-type(odd) > * {
+  background-color: #272727 !important;
+  color: #e0e0e0;
+}
+
+html.dark-mode .table-striped > tbody > tr:nth-of-type(even) > * {
+  background-color: #242424 !important;
+  color: #e0e0e0;
+}
+
 /* Bootstrap nav-tabs */
 html.dark-mode .nav-tabs {
   border-bottom-color: #444;
