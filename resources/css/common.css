@@ -1338,6 +1338,50 @@ html.dark-mode .tabb a:hover {
   color: #b8d0fb;
 }
 
+/* Status cell colors — selectors include tr.odd/tr.even to match (0,4,4) specificity
+   of the stripe rules above; being declared later wins the tie */
+html.dark-mode .tabb tbody tr.odd td.normal,
+html.dark-mode .tabb tbody tr.even td.normal,
+html.dark-mode .tabb tbody tr td.normal,
+html.dark-mode .table-heading td.normal {
+  background-color: #2a5c2a !important;
+}
+
+html.dark-mode .tabb tbody tr.odd td.warning,
+html.dark-mode .tabb tbody tr.even td.warning,
+html.dark-mode .tabb tbody tr td.warning,
+html.dark-mode .table-heading td.warning {
+  background-color: #7a4200 !important;
+  color: #ffffff !important;
+}
+
+html.dark-mode .tabb tbody tr.odd td.error,
+html.dark-mode .tabb tbody tr.even td.error,
+html.dark-mode .tabb tbody tr td.error,
+html.dark-mode .table-heading td.error {
+  background-color: #7a1a1a !important;
+  color: #ffffff !important;
+}
+
+html.dark-mode .tabb tbody tr.odd td.disabled-test,
+html.dark-mode .tabb tbody tr.even td.disabled-test,
+html.dark-mode .tabb tbody tr td.disabled-test,
+html.dark-mode .table-heading td.disabled-test {
+  background-color: #5a5a00 !important;
+}
+
+/* Links inside green (.normal) cells need dark text for contrast */
+html.dark-mode .tabb td.normal a,
+html.dark-mode .tabb td.normal a:link,
+html.dark-mode .tabb td.normal a:visited {
+  color: #ffff00;
+  font-weight: bold;
+}
+
+html.dark-mode .tabb td.normal a:hover {
+  color: #ffffff;
+}
+
 /* .cdash-link used directly on <a> elements */
 html.dark-mode a.cdash-link,
 html.dark-mode a.cdash-link:link,
@@ -1506,4 +1550,100 @@ html.dark-mode .nav-tabs .nav-link.disabled {
   color: #555;
   background-color: #222;
   border-color: #333;
+}
+
+/* DaisyUI / Tailwind component overrides */
+html.dark-mode .tw-bg-base-200 {
+  background-color: #2a2a2a !important;
+}
+
+html.dark-mode .tw-bg-base-100 {
+  background-color: #1a1a1a !important;
+}
+
+html.dark-mode .tw-bg-white {
+  background-color: #222222 !important;
+  color: #e0e0e0 !important;
+}
+
+html.dark-mode .tw-border-base-300 {
+  border-color: #444 !important;
+}
+
+html.dark-mode .tw-divide-y > * {
+  border-color: #444 !important;
+}
+
+html.dark-mode .tw-text-neutral-500 {
+  color: #aaa !important;
+}
+
+html.dark-mode .tw-link,
+html.dark-mode .tw-link-hover {
+  color: #90b8f8;
+}
+
+html.dark-mode .tw-badge-outline {
+  border-color: #666;
+  color: #aaa;
+}
+
+html.dark-mode .tw-collapse,
+html.dark-mode .tw-collapse-content {
+  background-color: #2a2a2a;
+  color: #e0e0e0;
+}
+
+html.dark-mode .tw-table {
+  color: #e0e0e0;
+}
+
+html.dark-mode .tw-table-zebra tbody tr:nth-child(odd) td,
+html.dark-mode .tw-table-zebra tbody tr:nth-child(odd) th {
+  background-color: #2a2a2a;
+}
+
+html.dark-mode .tw-table-zebra tbody tr:nth-child(even) td,
+html.dark-mode .tw-table-zebra tbody tr:nth-child(even) th {
+  background-color: #242424;
+}
+
+html.dark-mode .tw-shadow {
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.6);
+}
+
+/* ConfigureCard / BuildConfigure page label text */
+html.dark-mode .tw-font-bold,
+html.dark-mode .tw-font-mono,
+html.dark-mode .tw-text-small {
+  color: #e0e0e0;
+}
+
+/* CodeMirror editor dark theme */
+html.dark-mode .cm-editor {
+  background-color: #1e1e1e;
+}
+
+html.dark-mode .cm-scroller {
+  background-color: #1e1e1e;
+}
+
+html.dark-mode .cm-content,
+html.dark-mode .cm-line {
+  background-color: #1e1e1e;
+  color: #d4d4d4;
+}
+
+html.dark-mode .cm-gutters {
+  background-color: #252526;
+  color: #858585;
+  border-right-color: #444;
+}
+
+html.dark-mode .cm-activeLineGutter {
+  background-color: #2a2d2e;
+}
+
+html.dark-mode .cm-selectionBackground {
+  background-color: #264f78 !important;
 }
