@@ -1621,27 +1621,27 @@ html.dark-mode .tw-text-small {
 
 /* CodeMirror editor dark theme */
 html.dark-mode .cm-editor {
-  background-color: #1e1e1e;
+  background-color: #1e1e1e !important;
 }
 
 html.dark-mode .cm-scroller {
-  background-color: #1e1e1e;
+  background-color: #1e1e1e !important;
 }
 
 html.dark-mode .cm-content,
 html.dark-mode .cm-line {
-  background-color: #1e1e1e;
-  color: #d4d4d4;
+  background-color: #1e1e1e !important;
+  color: #d4d4d4 !important;
 }
 
 html.dark-mode .cm-gutters {
-  background-color: #252526;
-  color: #858585;
-  border-right-color: #444;
+  background-color: #252526 !important;
+  color: #858585 !important;
+  border-right-color: #444 !important;
 }
 
 html.dark-mode .cm-activeLineGutter {
-  background-color: #2a2d2e;
+  background-color: #2a2d2e !important;
 }
 
 html.dark-mode .cm-selectionBackground {
