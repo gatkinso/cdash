@@ -21,6 +21,7 @@ $userInProject = isset($project) && auth()->user() !== null && \App\Models\Proje
                 @if(Auth::check())
                     <a class="cdash-link" href="{{ url('/user') }}">My CDash</a>
                 @endif
+                <a class="cdash-link" id="dark-mode-toggle" href="#" onclick="toggleDarkMode(); return false;">Dark Mode</a>
             </span>
 
             @if(config('cdash.global_banner') !== null && strlen(config('cdash.global_banner')) > 0)
@@ -331,3 +332,19 @@ $userInProject = isset($project) && auth()->user() !== null && \App\Models\Proje
         <div id="calendar"></div>
     @endif
 </div>
+
+<script>
+(function () {
+    var isDark = localStorage.getItem('cdash-dark-mode') === 'true';
+    if (isDark) {
+        document.documentElement.classList.add('dark-mode');
+        document.getElementById('dark-mode-toggle').textContent = 'Light Mode';
+    }
+})();
+
+function toggleDarkMode() {
+    var isDark = document.documentElement.classList.toggle('dark-mode');
+    localStorage.setItem('cdash-dark-mode', isDark);
+    document.getElementById('dark-mode-toggle').textContent = isDark ? 'Light Mode' : 'Dark Mode';
+}
+</script>
